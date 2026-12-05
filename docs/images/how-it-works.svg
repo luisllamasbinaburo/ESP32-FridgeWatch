@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="858" height="298" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+
+  <!-- inputs -->
+  <rect x="24" y="40" width="150" height="58" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="99" y="64" text-anchor="middle" font-size="15" font-weight="600" fill="#0a3069">Accelerometer</text>
+  <text x="99" y="84" text-anchor="middle" font-size="12" fill="#0a3069">gravity, in g</text>
+
+  <rect x="24" y="190" width="150" height="58" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="99" y="214" text-anchor="middle" font-size="15" font-weight="600" fill="#0a3069">Gyroscope</text>
+  <text x="99" y="234" text-anchor="middle" font-size="12" fill="#0a3069">rotation, in °/s</text>
+
+  <!-- calibration -->
+  <rect x="214" y="30" width="190" height="78" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="309" y="54" text-anchor="middle" font-size="14" font-weight="600" fill="#24292f">Calibration (1.5 s)</text>
+  <text x="309" y="74" text-anchor="middle" font-size="12" fill="#24292f">average → "up" vector</text>
+  <text x="309" y="92" text-anchor="middle" font-size="12" fill="#24292f">and gyro bias</text>
+
+  <rect x="214" y="190" width="190" height="58" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="309" y="214" text-anchor="middle" font-size="14" font-weight="600" fill="#24292f">gyro − bias</text>
+  <text x="309" y="234" text-anchor="middle" font-size="12" fill="#24292f">bias re-learnt while closed</text>
+
+  <!-- projection -->
+  <rect x="444" y="110" width="150" height="78" rx="8" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="519" y="138" text-anchor="middle" font-size="14" font-weight="600" fill="#4d2d00">Door rate</text>
+  <text x="519" y="160" text-anchor="middle" font-size="13" fill="#4d2d00">ω · up</text>
+  <text x="519" y="177" text-anchor="middle" font-size="11" fill="#4d2d00">hinges are vertical</text>
+
+  <!-- integration -->
+  <rect x="634" y="30" width="200" height="78" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="734" y="54" text-anchor="middle" font-size="14" font-weight="600" fill="#24292f">Door angle = ∫ rate dt</text>
+  <text x="734" y="74" text-anchor="middle" font-size="12" fill="#24292f">relaxes to 0 while</text>
+  <text x="734" y="92" text-anchor="middle" font-size="12" fill="#24292f">closed and still (drift)</text>
+
+  <rect x="634" y="170" width="200" height="98" rx="8" fill="#dafbe1" stroke="#4ac26b"/>
+  <text x="734" y="194" text-anchor="middle" font-size="14" font-weight="600" fill="#116329">Open / closed</text>
+  <text x="734" y="214" text-anchor="middle" font-size="12" fill="#116329">open above 12°</text>
+  <text x="734" y="232" text-anchor="middle" font-size="12" fill="#116329">closed below 4°, or when</text>
+  <text x="734" y="250" text-anchor="middle" font-size="12" fill="#116329">it bumps into the frame</text>
+
+  <!-- arrows -->
+  <path d="M174,69 L210,69" stroke="#57606a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M174,219 L210,219" stroke="#57606a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M309,108 L309,186" stroke="#57606a" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#arrow)"/>
+  <text x="316" y="152" font-size="11" fill="#57606a">bias</text>
+  <path d="M404,69 L470,69 L470,106" stroke="#57606a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="420" y="62" font-size="11" fill="#57606a">up</text>
+  <path d="M404,219 L470,219 L470,192" stroke="#57606a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M594,149 L614,149 L614,69 L630,69" stroke="#57606a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M734,108 L734,166" stroke="#57606a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M174,79 L190,79 L190,286 L734,286 L734,272" stroke="#57606a" stroke-width="1.5" stroke-dasharray="3 4" fill="none" marker-end="url(#arrow)"/>
+  <text x="300" y="280" font-size="11" fill="#57606a">bump: |accel| far from 1 g while swinging shut</text>
+</svg>
