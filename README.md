@@ -59,7 +59,7 @@ You need two ESP32 devices: a **sensor** with an IMU, and a **monitor** with a s
 
 | Device | As sensor | As monitor | Notes |
 |---|---|---|---|
-| M5StickC Plus | 🟡 compiles, not tested on hardware | 🟡 compiles, not tested on hardware | Main target. The 2021 prototype of this project ran on it |
+| M5StickC Plus | ✅ tested on hardware | ✅ tested on hardware | Main target, 135x240 |
 | M5StickC Plus2 | 🟡 compiles, not tested on hardware | 🟡 compiles, not tested on hardware | Same screen and IMU as the Plus |
 | M5StickC | 🟡 compiles, not tested on hardware | 🟡 compiles, not tested on hardware | 80x160, smaller text |
 | M5Stack Core2 | 🟡 compiles, not tested on hardware | 🟡 compiles, not tested on hardware | 320x240 |
